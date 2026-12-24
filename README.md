@@ -3,7 +3,7 @@ Hello, i am Hansel,
 - 😄 My full name   : Hansel Matthew
 - 🎓 School         : EE University of Indonesia, DS University of Sydney
 - 👨🏼‍💻 Interest       : Programming, artificial intelligence, automation, machine learning, robotics, basically any 
-- 🙇 Currently      : iOS Engineer at Mediatropy Digital Agency & creating a more accessible world through Comute.app
+- 🙇 Currently      : Software Engineer at Swipejobs
 - 🍳 Can do         : Robotics using C++, Data stuff using Python, iOS dev using Swift. Currently learning backend with Node and all other data stuff through my master's degree.
 
 <p><a href="https://github.com/hnslmp" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a> 
